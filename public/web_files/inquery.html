@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#414C5E" />
+    <meta name="author" content="Abdelrhman Elnhas" />
+    <meta name="MobileOptimized" content="320" />
+    <meta property="og:title" content="Hemam Elsharq" />
+    <meta property="og:type" content="website" />
+    <title>همم الشرق العقارية</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="assets/Bootstrap/css/bootstrap.min.css" />
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="assets/FontAwesome/css/all.min.css" />
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/inquiry.css" />
+    <!-- Animate CSS -->
+    <link rel="stylesheet" href="./assets/Wow/css/animate.css" />
+  </head>
+
+  <body>
+    <!-- Header Section -->
+    <header class="d-flex justify-content-between">
+      <nav class="navbar navbar-expand-md w-100">
+        <div
+          class="container d-flex align-items-center justify-content-between gap-1"
+        >
+          <div class="header__logo">
+            <img class="navbar-brand" src="images/logo.svg" alt="Logo" />
+          </div>
+
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav m-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link" aria-current="page" href="index.html"
+                  >الرئيسية</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" aria-current="page" href="#About">
+                  عن الشركة
+                </a>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link active"
+                  aria-current="page"
+                  href="projects.html"
+                  >مشروعاتنا</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" aria-current="page" href="news.html"
+                  >آخر الاخبار</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" aria-current="page" href="contact.html"
+                  >تواصل معنا</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="d-flex align-items-center">
+            <div>
+              <button
+                onclick="window.location.href='inquiry.html'"
+                class="solid-btn header__button"
+              >
+                سجل إهتمامك
+              </button>
+            </div>
+            <button
+              class="navbar-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navbarNav"
+              aria-controls="navbarNav"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
+              <i class="fa-solid fa-bars"></i>
+            </button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="inquery">
+        <div class="container">
+          <div class="row h-100 w-100 align-items-center">
+            <div class="col-md-6">
+              <h2>ابحث عن شقتك المثالية معنــــــــــا!</h2>
+              <p class="text-end">
+                في همم الشرق العقارية، نوفر لك خدمة البحث المخصص عن العقارات،
+                حيث يمكنك مشاركة تفاصيل متطلباتك وسنتولى مهمة العثور على الشقة
+                المناسبة لك. سواء كنت تبحث عن موقع مميز، مساحة معينة، ميزانية
+                محددة، أو مواصفات خاصة، نحن ملتزمون بتقديم أفضل الخيارات لك.
+              </p>
+            </div>
+            <div class="col-md-6 inqury">
+              <div class="bg">
+                <h3>لم تجد الشقة التي تبحث عنها على موقعنا؟</h3>
+                <p>لا تقلق، نحن هنا لمساعدتك!</p>
+                <form action="">
+                  <div class="row">
+                    <div class="col-12">
+                      <input type="text" placeholder="الاسم " />
+                    </div>
+                    <div class="col-12>
+                    <input type="email" placeholder="البريد الالكتروني" />
+                  </div>
+                  <div class="col-12">
+                    <input type="text" placeholder="رقم الجوال" />
+                  </div>
+                  <div class="col-12">
+                    <input
+                      type="text"
+                      placeholder="مساحة الشقة المراد شرائها"
+                    />
+                  </div>
+                  <div class="col-12">
+                    <input
+                      type="text"
+                      placeholder="عنوان الشقة المراد شرائها"
+                    />
+                  </div>
+                  <div class="col-12">
+                    <textarea
+                      name=""
+                      id=""
+                      cols="30"
+                      rows="10"
+                      placeholder="تفاصيل اخري"
+                    ></textarea>
+                  </div>
+                  <div class="col-8 d-flex p-0 align-items-center">
+                    <input type="checkbox" class="checkbox" name="" id="" />
+                    <label for=""
+                      >بالضغط هنا فإنك توافق على سياسات الخصوصية لدينا</label
+                    >
+                  </div>
+                  <div class="col-4 text-start p-0">
+                    <button
+                      type="submit"
+                      class="solid-btn2 px-5 contact__button"
+                    >
+                      ارسل
+                    </button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer id="Footer">
+      <div class="container">
+        <div class="text-center text-lg-end text-white pt-5">
+          <div class="text-center text-md-end mt-5">
+            <div class="row mt-3">
+              <div
+                class="col-md-3 col-lg-4 col-xl-3 d-flex flex-column align-items-center align-items-md-start justify-content-center mb-4 mb-md-0"
+              >
+                <img
+                  src="./images/logoW.svg"
+                  class="img-fluid"
+                  alt="Hemam Elsharq Logo"
+                />
+                <div class="hero__social__icons d-flex p-0 footer__social mt-3">
+                  <ul
+                    class="d-flex justify-content-center align-items-center gap-3"
+                  >
+                    <li>
+                      <a href=""><i class="fa-brands fa-whatsapp"></i></a>
+                    </li>
+                    <li>
+                      <a href=""><i class="fa-brands fa-instagram"></i></a>
+                    </li>
+                    <li>
+                      <a href=""><i class="fa-brands fa-x-twitter"></i></a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="links col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+                <h6>روابط مفيدة</h6>
+                <p>
+                  <a href="index.html">الرئيسية</a>
+                </p>
+                <p>
+                  <a href="projects.html">مشاريعنا</a>
+                </p>
+                <p>
+                  <a href="news.html">أخر الأخبار</a>
+                </p>
+                <p>
+                  <a href="contact.html">تواصل معنا</a>
+                </p>
+              </div>
+
+              <div class="links col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
+                <h6>الصفحات القانونية</h6>
+                <p>
+                  <a href="#">سياسة الخصوصية</a>
+                </p>
+                <p>
+                  <a href="#">الشروط و الاحكام</a>
+                </p>
+                <p>
+                  <a href="#">المعلومات القانونية</a>
+                </p>
+              </div>
+
+              <div
+                class="footer__subscription col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4"
+              >
+                <h6>جريدتنا الإلكترونية</h6>
+                <p class="">أحصل على آخر المواضيع والأخبار في بريدك</p>
+                <form action="" class="footer__subscription__form">
+                  <input
+                    type="email"
+                    name=""
+                    id=""
+                    placeholder="بريدك الإلكتروني"
+                  />
+                  <button>اشترك</button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footerBottom text-center p-3">
+        <span>همم الشرق العقارية</span>
+        - جميع الحقوق محفوظة 2025
+      </div>
+    </footer>
+
+    <!-- Bootstrap Script File -->
+    <script src="assets/Bootstrap/js/bootstrap.min.js"></script>
+    <!-- FontAwesome Script File -->
+    <script src="assets/FontAwesome/js/all.min.js"></script>
+    <!-- Filter Script -->
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const buttons = document.querySelectorAll(".nav-btn");
+        const tabs = document.querySelectorAll(".tab");
+
+        buttons.forEach((button) => {
+          button.addEventListener("click", function () {
+            buttons.forEach((btn) => btn.classList.remove("active"));
+            this.classList.add("active");
+            const targetSection = this.classList[1].replace("-tab", "");
+            tabs.forEach((tab) => tab.classList.remove("active"));
+            document.getElementById(targetSection).classList.add("active");
+          });
+        });
+        document.getElementById("all").classList.add("active");
+      });
+    </script>
+    <!-- WOW JS -->
+    <script src="./assets/Wow/js/wow.min.js"></script>
+    <script>
+      wow = new WOW({
+        boxClass: "wow", // default
+        animateClass: "animated", // default
+        offset: 0, // default
+        mobile: true, // default
+        live: true, // default
+      });
+      wow.init();
+    </script>
+  </body>
+</html>
