@@ -50,4 +50,21 @@ return [
         'client_secret' => env('APPLE_CLIENT_SECRET'),
         'redirect' => env('APPLE_REDIRECT'),
     ],
+    'ejar' => [
+        'api_url' => env('EJAR_API_URL', 'https://api.ejar.sa/v1'),
+        'api_key' => env('EJAR_API_KEY'),
+        'api_secret' => env('EJAR_API_SECRET'),
+    ],
+
+    'payment' => [
+        'api_url' => env('PAYMENT_API_URL', 'https://api.paymentgateway.sa/v1'),
+        'merchant_id' => env('PAYMENT_MERCHANT_ID'),
+        'secret_key' => env('PAYMENT_SECRET_KEY'),
+        'callback_url' => env('PAYMENT_CALLBACK_URL', 'https://your-domain.com/api/webhooks/payment'),
+    ],
+
+    'sms' => [
+        'api_key' => env('SMS_API_KEY'),
+        'sender_id' => env('SMS_SENDER_ID', 'EJARAPP'),
+    ],
 ];

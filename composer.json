@@ -8,6 +8,7 @@
         "php": "^8.1",
         "flugger/laravel-responder": "^3.4",
         "guzzlehttp/guzzle": "^7.2",
+        "jschaedl/iban-validation": "^2.5",
         "laravel/framework": "^10.0",
         "laravel/sanctum": "^3.3",
         "laravel/socialite": "^5.16",

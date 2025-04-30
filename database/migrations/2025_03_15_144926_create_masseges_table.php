@@ -13,11 +13,10 @@ return new class extends Migration
     {
         Schema::create('masseges', function (Blueprint $table) {
             $table->uuid('id')->primary();
-            $table->string('frname')->nullable();
-            $table->string('lsname')->nullable(); 
+            $table->string('name')->nullable();
             $table->string('email')->nullable();
-            $table->string('phone')->nullable(); 
-            $table->text('massege'); 
+            $table->string('phone')->nullable();
+            $table->text('massege');
             $table->timestamps();
         });
     }
